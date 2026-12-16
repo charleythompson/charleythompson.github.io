@@ -25,5 +25,3 @@ Because of that, I would like to get better at software design and architecture.
 ## The Future
 
 In the future, I hope to become a well-rounded software developer while continuing to pursue my passion for game development in my own time. General computer science lets me learn skills that apply to many different careers, while game development gives me a creative outlet. I think I would be happiest in a role where I can take a complicated idea, organize it into smaller, bite-sized pieces, and help build the structure that makes the rest of the project possible.
-
-A few notes: Building the Skeleton is a pretty good title because it ties directly into the most distinctive
