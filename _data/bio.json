@@ -6,63 +6,106 @@
     "email": "charley.thomps@gmail.com",
     "phone": "952-388-9695",
     "website": "https://charleythompson.github.io",
-    "summary": "I am studying for a B.S. in Computer Science in the Department of Information and Computer Sciences at the University of Hawaii. I expect to graduate in Spring, 2028.",
-    "location": { "address": "", "postalCode": "96814", "city": "Honolulu", "countryCode": "USA", "region": "Hawaii" },
+    "summary": "I am pursuing a B.S. in Computer Science at the University of Hawaiʻi at Mānoa and expect to graduate in spring 2028. I am particularly interested in software architecture and development, with a personal passion for game development and 3D graphics.",
+    "location": {
+      "address": "",
+      "postalCode": "96814",
+      "city": "Honolulu",
+      "countryCode": "USA",
+      "region": "Hawaii"
+    },
     "profiles": [
-      { "network": "github", "username": "charleythompson", "url": "https://github.com/charleythompson" },
-      { "network": "linkedin", "username": "charley-thompson", "url": "https://www.linkedin.com/in/charley-thompson/" }
+      {
+        "network": "github",
+        "username": "charleythompson",
+        "url": "https://github.com/charleythompson"
+      },
+      {
+        "network": "linkedin",
+        "username": "charley-thompson",
+        "url": "https://www.linkedin.com/in/charley-thompson/"
+      }
     ]
   },
   "interests": [
-    { "name": "Software Engineering" },
-    { "name": "3D Graphics" },
-    { "name": "Sustainability" },
-    { "name": "Game Development" }
+    {
+      "name": "Software Engineering"
+    },
+    {
+      "name": "3D Graphics"
+    },
+    {
+      "name": "Sustainability"
+    },
+    {
+      "name": "Game Development"
+    }
   ],
   "skills": [
     {
-      "name": "Languages and Frameworks",
-      "keywords": [ "Java", "C", "Python", "Typescript", "Javascript", "GDScript" ]
+      "name": "Programming Languages",
+      "keywords": [
+        "Java",
+        "C",
+        "Python",
+        "TypeScript",
+        "JavaScript",
+        "GDScript"
+      ]
     },
     {
-      "name": "Toolsets/OS",
-      "keywords": [ "Git/GitHub", "Vim", "jGRASP", "Godot", "Autodesk Maya" ]
+      "name": "Frameworks",
+      "keywords": [
+        "Next.js",
+        "React",
+        "Bootstrap"
+      ]
+    },
+    {
+      "name": "Development Tools",
+      "keywords": [
+        "Git",
+        "GitHub",
+        "VS Code",
+        "Playwright",
+        "Vercel"
+      ]
+    },
+    {
+      "name": "Software Engineering",
+      "keywords": [
+        "Agile Project Management",
+        "Version Control",
+        "Software Testing"
+      ]
+    },
+    {
+      "name": "Creative Tools",
+      "keywords": [
+        "Godot",
+        "Autodesk Maya"
+      ]
     }
   ],
   "education": [
-    {
-      "institution": "Kapiʻolani Community College, Honolulu, HI",
-      "area": "Computer Science",
-      "studyType": "",
-      "startDate": "2024-08-31",
-      "endDate": "2026-06-01",
-      "courses": [
-      ]
-    },
     {
       "institution": "University of Hawaii, Honolulu, HI",
       "area": "Computer Science (expected Spring, 2028)",
       "studyType": "B.S.",
       "startDate": "2026-08-31",
       "endDate": "Present",
-      "courses": [
-      ]
+      "courses": []
+    },
+    {
+      "institution": "Kapiʻolani Community College, Honolulu, HI",
+      "area": "Computer Science",
+      "studyType": "",
+      "startDate": "2024-08-31",
+      "endDate": "2026-06-01",
+      "courses": []
     }
   ],
   "work": [
-    {
-      "company": "Safeway",
-      "position": "Assistant Manager",
-      "website": "",
-      "startDate": "2020-10-31",
-      "endDate": "2022-05-15",
-      "summary": "Worked in management at Safeway's deli department",
-      "highlights": [
-        "Supported and motivated team members during busy shifts to maintain morale",
-        "Conducted overnight inventory counts to maintain accurate stock levels",
-        "De-escalated difficult customer interactions"
-      ]
-    },
     {
       "company": "Chambers Escape Games",
       "position": "Escape Room Operator",
@@ -75,27 +118,19 @@
         "Diagnosed connectivity problems and performed basic network configuration, including IP address changes",
         "Researched vendor documentation to automate the game timer setup, eliminating a repetitive manual setup"
       ]
-    }
-  ],
-  "": [
+    },
     {
-      "organization": "",
+      "company": "Safeway",
+      "position": "Assistant Manager",
       "website": "",
-      "position": "",
-      "startDate": "",
-      "endDate": "",
-      "summary": "",
+      "startDate": "2020-10-31",
+      "endDate": "2022-05-15",
+      "summary": "Worked in management at Safeway's deli department",
       "highlights": [
-        ""
+        "Supported and motivated team members during busy shifts to maintain morale",
+        "Conducted overnight inventory counts to maintain accurate stock levels",
+        "De-escalated difficult customer interactions"
       ]
-    }
-  ],
-  "": [
-    {
-      "title": "",
-      "date": "",
-      "awarder": "",
-      "summary": ""
     }
   ],
   "references": [
