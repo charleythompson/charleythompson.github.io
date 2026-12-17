@@ -3,7 +3,7 @@ layout: essay
 type: essay
 title: "A Necessary Hassle"
 date: 2026-09-24
-published: true
+published: false
 labels:
   - Coding Standards
   - ESLint
