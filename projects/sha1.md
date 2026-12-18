@@ -4,6 +4,7 @@ type: project
 image: img/sha1.png
 title: "SHA-1 Implementation"
 date: Spring 2026
+sort_date: "2026-05"
 published: true
 labels:
   - C

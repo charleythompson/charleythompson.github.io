@@ -4,6 +4,7 @@ type: project
 image: img/rocket.png
 title: "Interrupted Launch"
 date: September 2026
+sort_date: "2026-09"
 published: true
 labels:
   - Autodesk Maya

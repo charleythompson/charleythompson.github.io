@@ -4,6 +4,7 @@ type: project
 image: img/fish.png
 title: "Iʻa Quest"
 date: Spring 2025
+sort_date: "2025-05"
 published: true
 labels:
   - Java

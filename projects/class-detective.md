@@ -4,6 +4,7 @@ type: project
 image: img/class-detective/logo-black.png
 title: "Class Detective"
 date: Fall 2026
+sort_date: "2026-12"
 published: true
 labels:
   - TypeScript
