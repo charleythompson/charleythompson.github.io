@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/class-detective/dashboard.png
+image: img/class-detective/logo-black.png
 title: "Class Detective"
 date: Fall 2026
 published: true
